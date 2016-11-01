@@ -16,5 +16,5 @@ To install a python package via pip:
    
 You MUST complete step 1 first for the following to work.   
 **Step 2.** To publish to freeboard, run dweet_publish.py. (To check that it works, go to: https://dweet.io/follow/iotEnviroSCALE_BUET, https://freeboard.io/board/AnH7Wi)   
-**Step 3.** To publish to plotly, run plotly/humidity, plotly/temperature ... (To check, visit: https://plot.ly/~enviro_scale/)
+**Step 3.** To publish to plotly, run plotly/humidity, plotly/temperature ... (To check, visit: https://plot.ly/~enviro_scale/)   
 **Step 4.** [optional] to test what is being sent, you can run final_subscriber.py   
