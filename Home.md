@@ -2,9 +2,8 @@
 Python version 2.7.3
 ## Dependencies
 * bitstruct
-* json
 * paho-mqtt
-* sqlite3   
+      
 To install a python package via pip:
 > > > > > > > pip install paho-mqtt
 
