@@ -1,7 +1,8 @@
 # Before Starting
 Python version 2.7.3
 ## Dependencies
-* bitstruct
+* bitstruct  
+* plotly
 * paho-mqtt
       
 To install a python package via pip:
