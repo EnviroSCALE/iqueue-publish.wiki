@@ -8,6 +8,11 @@ Python version 2.7.3
 To install a python package via pip:
 > > > > > > > pip install paho-mqtt
 
+### Setting up plotly   
+https://plot.ly/python/getting-started/  
+** Issues **:   
+- use py.plot instead of py.iplot in case you run into KeyError: 'plotly_domain' (Ref: http://stackoverflow.com/questions/34929778/keyerror-plotly-domain-when-using-plotly-to-do-scatter-plot-in-python)
+
 
 ## Steps to collect:
 **Step 1.** Run publish_script.py.   
