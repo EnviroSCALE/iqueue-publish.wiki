@@ -4,7 +4,7 @@ Python version 2.7.3
 * bitstruct
 * json
 * paho-mqtt
-* sqlite
+* sqlite3   
 To install a python package via pip:
 > > > > > > > pip install paho-mqtt
 
